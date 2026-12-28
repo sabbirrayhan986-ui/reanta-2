@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark}
+html,body{margin:0;min-height:100%;background:#03020a;color:#f8e9f7;font-family:Arial,sans-serif}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;padding:12px}
+.stage{position:relative;width:min(480px,94vw);aspect-ratio:9/16;overflow:hidden;background:#03020a;border:1px solid rgba(242,170,234,.16);box-shadow:0 0 80px rgba(142,53,157,.16)}
+canvas{display:block;width:100%;height:100%}
+.brand,.hint{position:absolute;left:16px;pointer-events:none;font:9px "Courier New",monospace;letter-spacing:.22em;color:rgba(255,232,251,.46)}
+.brand{top:15px}.hint{bottom:14px;letter-spacing:.13em;color:rgba(255,232,251,.26)}
+.controls{width:min(480px,94vw);display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+button{border:1px solid #684766;background:#160d1b;color:#fff0fb;padding:10px 13px;font:12px "Courier New",monospace;cursor:pointer}
+button:hover:not(:disabled){background:#2c1832}button:disabled{opacity:.4;cursor:not-allowed}
+#status{font:11px "Courier New",monospace;color:#cba8c9}
+@media(max-width:520px){body{padding:7px}.controls{gap:6px}button{font-size:10px;padding:9px 10px}#status{width:100%}}
